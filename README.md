@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="./phoenix-dranzer-animation.gif" width="100%" alt="Full-width animated Dranzer-inspired phoenix spinning top banner"/>
+<!-- <img src="./phoenix-dranzer-animation.gif" width="100%" alt="Full-width animated Dranzer-inspired phoenix spinning top banner"/> -->
 
 # M. Uday Kumar 
 
 **(methreudaykumar@gmail.com)**
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2600&pause=900&color=C084FC&center=true&vCenter=true&width=560&lines=Building+backend+APIs+with+FastAPI;Exploring+data+engineering;Python+%7C+SQL+%7C+Cloud" alt="Animated introduction"/>
+<!-- <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2600&pause=900&color=C084FC&center=true&vCenter=true&width=560&lines=Building+backend+APIs+with+FastAPI;Exploring+data+engineering;Python+%7C+SQL+%7C+Cloud" alt="Animated introduction"/> -->
 
 <a href="https://github.com/udaykumarcoder"><img src="https://komarev.com/ghpvc/?username=udaykumarcoder&style=flat-square&color=7E22CE&label=VISITORS" alt="Profile visitors"/></a>
 <a href="https://github.com/udaykumarcoder?tab=followers"><img src="https://img.shields.io/github/followers/udaykumarcoder?style=flat-square&color=7E22CE&label=FOLLOWERS" alt="GitHub followers"/></a>
